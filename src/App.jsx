@@ -8,9 +8,9 @@ import MovieModal from "./components/MovieModal";
 // 2. Go to Settings > API > Create (choose "Developer")
 // 3. Copy the "API Key (v3 auth)" and paste it between the quotes
 // ============================================================
-const API_KEY = "YOUR_TMDB_API_KEY_HERE";
+const API_KEY = "tt3896198&apikey=99b2ada4";
 
-const BASE_URL = "https://api.themoviedb.org/3";
+const BASE_URL = "http://www.omdbapi.com/?i=tt3896198&apikey=99b2ada4";
 
 function App() {
   // State: what the user typed in the search box
@@ -138,7 +138,7 @@ function App() {
       <footer className="text-center text-secondary mt-5 small">
         Data provided by{" "}
         <a
-          href="https://www.themoviedb.org/"
+          href="https://omdbapi.com/"
           target="_blank"
           rel="noreferrer"
         >
